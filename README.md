@@ -14,11 +14,11 @@
 ## :zap: Recent Activity	
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3](https://github.com/hr-for-impact/maazi-helm-charts/pull/3) in [hr-for-impact/maazi-helm-charts](https://github.com/hr-for-impact/maazi-helm-charts)
-2. 💪 Opened PR [#3](https://github.com/hr-for-impact/maazi-helm-charts/pull/3) in [hr-for-impact/maazi-helm-charts](https://github.com/hr-for-impact/maazi-helm-charts)
-3. ℹ️ Assigned PR [#3](https://github.com/hr-for-impact/maazi-helm-charts/pull/3) in [hr-for-impact/maazi-helm-charts](https://github.com/hr-for-impact/maazi-helm-charts)
-4. 🎉 Merged PR [#2](https://github.com/hr-for-impact/maazi-helm-charts/pull/2) in [hr-for-impact/maazi-helm-charts](https://github.com/hr-for-impact/maazi-helm-charts)
-5. 💪 Opened PR [#2](https://github.com/hr-for-impact/maazi-helm-charts/pull/2) in [hr-for-impact/maazi-helm-charts](https://github.com/hr-for-impact/maazi-helm-charts)
+1. 💪 Opened PR [#12](https://github.com/SetiZ/e-nvoice/pull/12) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
+2. ℹ️ Assigned PR [#12](https://github.com/SetiZ/e-nvoice/pull/12) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
+3. ❌ Closed PR [#11](https://github.com/SetiZ/e-nvoice/pull/11) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
+4. 💪 Opened PR [#11](https://github.com/SetiZ/e-nvoice/pull/11) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
+5. ℹ️ Assigned PR [#11](https://github.com/SetiZ/e-nvoice/pull/11) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
 <!--END_SECTION:activity-->
 
 <!--
