@@ -14,11 +14,11 @@
 ## :zap: Recent Activity	
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#12](https://github.com/SetiZ/e-nvoice/pull/12) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
-2. ℹ️ Assigned PR [#12](https://github.com/SetiZ/e-nvoice/pull/12) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
-3. ❌ Closed PR [#11](https://github.com/SetiZ/e-nvoice/pull/11) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
-4. 💪 Opened PR [#11](https://github.com/SetiZ/e-nvoice/pull/11) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
-5. ℹ️ Assigned PR [#11](https://github.com/SetiZ/e-nvoice/pull/11) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
+1. 🎉 Merged PR [#10](https://github.com/SetiZ/e-nvoice/pull/10) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
+2. 💪 Opened PR [#12](https://github.com/SetiZ/e-nvoice/pull/12) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
+3. ℹ️ Assigned PR [#12](https://github.com/SetiZ/e-nvoice/pull/12) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
+4. ❌ Closed PR [#11](https://github.com/SetiZ/e-nvoice/pull/11) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
+5. 💪 Opened PR [#11](https://github.com/SetiZ/e-nvoice/pull/11) in [SetiZ/e-nvoice](https://github.com/SetiZ/e-nvoice)
 <!--END_SECTION:activity-->
 
 <!--
